@@ -1,0 +1,223 @@
+{
+  "metal": {
+    "Mean image": {
+      "image_auroc": 0.8345124999999999,
+      "image_auroc_95ci": [
+        0.8098121939800054,
+        0.858799876386153
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9516666666666667,
+        "stain": 0.8804000000000001,
+        "hole": 1.0,
+        "patch": 0.5059833333333333
+      },
+      "pixel_auroc": 0.721407888073946,
+      "false_alarm_rate": 0.0475,
+      "detection_rate": {
+        "scratch": 0.8,
+        "stain": 0.5933333333333334,
+        "hole": 1.0,
+        "patch": 0.04
+      }
+    },
+    "PCA (linear)": {
+      "image_auroc": 0.938225,
+      "image_auroc_95ci": [
+        0.9229960253041722,
+        0.9515536109465818
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9892333333333332,
+        "stain": 0.89505,
+        "hole": 1.0,
+        "patch": 0.8686166666666668
+      },
+      "pixel_auroc": 0.9125559803557683,
+      "false_alarm_rate": 0.05,
+      "detection_rate": {
+        "scratch": 0.94,
+        "stain": 0.6933333333333334,
+        "hole": 1.0,
+        "patch": 0.58
+      }
+    },
+    "Conv autoencoder": {
+      "image_auroc": 0.9090958333333334,
+      "image_auroc_95ci": [
+        0.8918358252060659,
+        0.9265906960293504
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9704166666666667,
+        "stain": 0.8524499999999999,
+        "hole": 1.0,
+        "patch": 0.8135166666666667
+      },
+      "pixel_auroc": 0.9082156514713933,
+      "false_alarm_rate": 0.07,
+      "detection_rate": {
+        "scratch": 0.9333333333333333,
+        "stain": 0.62,
+        "hole": 1.0,
+        "patch": 0.4866666666666667
+      }
+    },
+    "autoencoder_minus_pca_image_auroc": {
+      "mean": -0.029657792726417526,
+      "95ci": [
+        -0.04471006640351993,
+        -0.01495409004950529
+      ]
+    }
+  },
+  "fabric": {
+    "Mean image": {
+      "image_auroc": 0.8750833333333333,
+      "image_auroc_95ci": [
+        0.8526658876211108,
+        0.895622999080659
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9999833333333333,
+        "stain": 0.99905,
+        "hole": 1.0,
+        "patch": 0.5013
+      },
+      "pixel_auroc": 0.6739598096320916,
+      "false_alarm_rate": 0.06,
+      "detection_rate": {
+        "scratch": 1.0,
+        "stain": 1.0,
+        "hole": 1.0,
+        "patch": 0.07333333333333333
+      }
+    },
+    "PCA (linear)": {
+      "image_auroc": 0.9970375,
+      "image_auroc_95ci": [
+        0.9940532738884046,
+        0.9991969520442944
+      ],
+      "by_defect_auroc": {
+        "scratch": 1.0,
+        "stain": 0.98815,
+        "hole": 1.0,
+        "patch": 1.0
+      },
+      "pixel_auroc": 0.9884672641699292,
+      "false_alarm_rate": 0.02,
+      "detection_rate": {
+        "scratch": 1.0,
+        "stain": 0.94,
+        "hole": 1.0,
+        "patch": 1.0
+      }
+    },
+    "Conv autoencoder": {
+      "image_auroc": 1.0,
+      "image_auroc_95ci": [
+        0.9999999999999999,
+        1.0
+      ],
+      "by_defect_auroc": {
+        "scratch": 1.0,
+        "stain": 1.0,
+        "hole": 1.0,
+        "patch": 1.0
+      },
+      "pixel_auroc": 0.995223903749468,
+      "false_alarm_rate": 0.08,
+      "detection_rate": {
+        "scratch": 1.0,
+        "stain": 1.0,
+        "hole": 1.0,
+        "patch": 1.0
+      }
+    },
+    "autoencoder_minus_pca_image_auroc": {
+      "mean": 0.0029210625712573143,
+      "95ci": [
+        0.0008030479557056214,
+        0.005946726111595434
+      ]
+    }
+  },
+  "concrete": {
+    "Mean image": {
+      "image_auroc": 0.6614375000000001,
+      "image_auroc_95ci": [
+        0.6288006433035976,
+        0.6927825343023399
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.6589833333333334,
+        "stain": 0.5357000000000001,
+        "hole": 0.9962666666666666,
+        "patch": 0.4548
+      },
+      "pixel_auroc": 0.7183697006402702,
+      "false_alarm_rate": 0.035,
+      "detection_rate": {
+        "scratch": 0.22,
+        "stain": 0.08666666666666667,
+        "hole": 0.9933333333333333,
+        "patch": 0.04
+      }
+    },
+    "PCA (linear)": {
+      "image_auroc": 0.9215041666666666,
+      "image_auroc_95ci": [
+        0.9045621591834914,
+        0.9361905611895048
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9949999999999999,
+        "stain": 0.7065833333333333,
+        "hole": 1.0,
+        "patch": 0.9844333333333333
+      },
+      "pixel_auroc": 0.9132031241706867,
+      "false_alarm_rate": 0.0375,
+      "detection_rate": {
+        "scratch": 0.98,
+        "stain": 0.15333333333333332,
+        "hole": 1.0,
+        "patch": 0.9533333333333334
+      }
+    },
+    "Conv autoencoder": {
+      "image_auroc": 0.8962083333333333,
+      "image_auroc_95ci": [
+        0.8747770714255265,
+        0.915689978477451
+      ],
+      "by_defect_auroc": {
+        "scratch": 0.9977833333333332,
+        "stain": 0.5948833333333333,
+        "hole": 1.0,
+        "patch": 0.9921666666666666
+      },
+      "pixel_auroc": 0.9077143021007575,
+      "false_alarm_rate": 0.02,
+      "detection_rate": {
+        "scratch": 0.98,
+        "stain": 0.1,
+        "hole": 1.0,
+        "patch": 0.9466666666666667
+      }
+    },
+    "autoencoder_minus_pca_image_auroc": {
+      "mean": -0.025122841352685277,
+      "95ci": [
+        -0.04276560297992678,
+        -0.00921763812683722
+      ]
+    }
+  },
+  "mean_over_surfaces": {
+    "Mean image": 0.7903444444444444,
+    "PCA (linear)": 0.9522555555555554,
+    "Conv autoencoder": 0.9351013888888889
+  }
+}
